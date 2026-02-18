@@ -26,6 +26,3 @@ The eval set includes adversarial inputs (tickets 26–30) containing prompt-inj
 - Extend the schema or add new fields (e.g., `urgency` or `resolution_status`).
 - Integrate automatic rubric scoring using libraries like [LangSmith evaluation tools](https://docs.langchain.com/langsmith/evaluation?utm_source=chatgpt.com).
 - Experiment with different model parameters (temperature, max_tokens) or few-shot examples to improve reliability.
-
-## License
-This project is released under the MIT License.
