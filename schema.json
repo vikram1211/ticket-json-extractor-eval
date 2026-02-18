@@ -1,0 +1,11 @@
+{
+    "ticket_id": null,
+    "issue_type": "access|performance|bug|outage|billing|how_to|other",
+    "severity": "p0|p1|p2|p3",
+    "product_area": "auth|network|app|database|crm|billing|other",
+    "summary": "",
+    "user_impact": "",
+    "requested_action": "",
+    "key_entities": [],
+    "missing_info": []
+}
